@@ -2,6 +2,7 @@
 title: REF BIKES
 etiquette: Vélo de fonction
 lien: https://ref-bikes.com/
+image: /fichiers/ref-bikes.jpg
 ordre: 1
 ---
 REF BIKES est un fabricant français de vélos, spécialiste du **vélo de fonction en entreprise**. Ses vélos, électriques ou musculaires, neufs ou reconditionnés, sont proposés à l'achat, à la location ou en abonnement, aux entreprises comme aux particuliers et aux indépendants.
