@@ -1,20 +1,20 @@
 {
-  "saison": "Saison 2025-2026",
+  "saison": "Saison 2026-2027",
   "ouverture": [
     {
       "jour": "Mercredi",
-      "detail": "Toute la journée",
+      "detail": "Toute la journée, 9 h – 12 h et 14 h – 17 h, avec David Coquard",
       "option": false
     },
     {
       "jour": "Jeudi matin",
-      "detail": "Ouverture assurée",
+      "detail": "Avec David Coquard",
       "option": false
     },
     {
-      "jour": "Jeudi après-midi, certains lundis",
-      "detail": "En option, à confirmer sur place",
-      "option": true
+      "jour": "Jeudi après-midi",
+      "detail": "Avec Sébastien Salinas",
+      "option": false
     }
   ],
   "permanences": [
