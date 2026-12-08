@@ -622,6 +622,16 @@
       "date": "2025-12-18",
       "creneau": "Ouvert la matinée",
       "horaires": ""
+    },
+    {
+      "date": "2026-06-15",
+      "creneau": "Journée",
+      "horaires": "9 h – 12 h et 14 h – 17 h"
+    },
+    {
+      "date": "2026-06-22",
+      "creneau": "Journée",
+      "horaires": "9 h – 12 h et 14 h – 17 h"
     }
   ]
 }
