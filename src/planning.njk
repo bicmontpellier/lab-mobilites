@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+title: Planning
+permalink: /planning/
+---
+<section class="view">
+  <div class="page-head"><span class="crumb"><a href="{{ '/' | url }}">Accueil</a> / Planning</span><h1>Planning d'exploitation de l'Atelier</h1>
+    <p>Pour toute intervention, surtout si vous n'êtes pas sur place, contactez {{ site.contact.nom }} ({{ site.contact.fonction }}) avant votre venue : {{ site.contact.telephone }}, <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>.</p></div>
+  <div class="section">
+    <h2>{{ planning.saison }}</h2>
+    <div class="open">{% for o in planning.ouverture %}<div class="slot{% if o.option %} opt{% endif %}"><b>{{ o.jour }}</b><span>{{ o.detail }}</span></div>{% endfor %}</div>
+  </div>
+  {% set avenir = planning.permanences | parMois(true) %}
+  <div>
+    <h2>Prochaines permanences</h2>
+    {% for m in avenir %}<div class="month"><h3>{{ m.titre }}</h3>{% for e in m.items %}<div class="cal-ev"><span class="d">{{ e.date | dateFr }}</span><span>{{ e.creneau }}{% if e.horaires %}, {{ e.horaires }}{% endif %}</span></div>{% endfor %}</div>
+    {% else %}<p class="empty" style="margin-top:12px">Les prochaines dates seront publiées ici. En attendant, fiez-vous aux jours d'ouverture ci-dessus et appelez avant de venir.</p>{% endfor %}
+  </div>
+  {% set passees = planning.permanences | parMois(false) %}
+  {% if passees.length %}
+  <details class="ev"><summary><span class="d">Archives</span><span>Permanences passées</span></summary><div class="body">
+    {% for m in passees %}<div class="month"><h3>{{ m.titre }}</h3>{% for e in m.items %}<div class="cal-ev"><span class="d">{{ e.date | dateFr }}</span><span>{{ e.creneau }}{% if e.horaires %}, {{ e.horaires }}{% endif %}</span></div>{% endfor %}</div>{% endfor %}
+  </div></details>
+  {% endif %}
+</section>

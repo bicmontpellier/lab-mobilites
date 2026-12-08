@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+title: Actualités
+permalink: /actualites/
+---
+<section class="view">
+  <div class="page-head"><span class="crumb"><a href="{{ '/' | url }}">Accueil</a> / Actualités</span><h1>Actualités du Lab</h1></div>
+  <div>
+    {% for a in collections.actus %}
+    <article class="news" id="{{ a.fileSlug }}"><span class="date">{{ a.data.date | dateFr }}</span><div class="body"><h3>{{ a.data.title }}</h3><p>{{ a.data.resume }}</p>
+      {% if a.content | trim %}<div class="prose">{{ a.content | safe }}</div>{% endif %}
+      {% if a.data.galerie or a.data.image %}<div class="pics">{% if a.data.image %}<img src="{{ a.data.image | url }}" alt="">{% endif %}{% for g in a.data.galerie %}<img src="{{ g | url }}" alt="">{% endfor %}</div>{% endif %}
+      {% if a.data.fichier or a.data.lien %}<div class="links"><a href="{{ a.data | lienRessource }}">{% if a.data.fichier %}Télécharger le document{% else %}En savoir plus{% endif %} →</a></div>{% endif %}</div></article>
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,24 @@
+{
+  "titre": "Lab Mobilités urbaines",
+  "sous_titre": "Halle de l'Innovation · Montpellier BIC",
+  "accroche": "Lab Mobilités urbaines",
+  "introduction": "Le Lab Mobilités urbaines, au sein de la Halle de l'Innovation (HDI), rassemble un Atelier vélo piloté par le pôle EMTEC du lycée Pierre Mendès France, un laboratoire d'exploration des nouvelles technologies et des nouveaux modes de déplacement urbains, et un centre de conférences et de rencontres.",
+  "contact": {
+    "nom": "David Coquard",
+    "fonction": "Pôle EMTEC, lycée Pierre Mendès France",
+    "telephone": "06 83 01 61 05",
+    "email": "david.coquard@ac-montpellier.fr",
+    "presentation": "Contactez-le avant toute venue pour programmer une intervention à l'Atelier."
+  },
+  "chiffres": [
+    { "valeur": "10 €/h", "texte": "Taux horaire de l'atelier école" },
+    { "valeur": "Gratuit", "texte": "Devis et conseil" },
+    { "valeur": "300 h+", "texte": "De présence des élèves sur la saison 2024-2025" }
+  ],
+  "porteurs": {
+    "titre": "Vous portez un projet de mobilité urbaine ?",
+    "texte": "Le Lab est un pôle d'accueil des projets innovants liés aux mobilités douces et actives, au cœur de l'incubateur du BIC.",
+    "bouton": "Contacter le BIC",
+    "lien": "https://www.bic-montpellier.com/fr"
+  }
+}

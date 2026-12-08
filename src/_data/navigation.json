@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "titre": "Accueil", "url": "/" },
+    { "titre": "L'Atelier vélo", "url": "/atelier/" },
+    { "titre": "Planning", "url": "/planning/" },
+    { "titre": "Tarifs", "url": "/tarifs/" },
+    { "titre": "Actualités", "url": "/actualites/" },
+    { "titre": "Projets au BIC", "url": "/projets/" }
+  ]
+}

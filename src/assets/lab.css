@@ -1,0 +1,37 @@
+/* Ajouts propres au site Lab Mobilités urbaines : structure SECO (comme Impact), couleur dominante ocre « vélo » */
+:root{--teal:#6e4a10;--teal-soft:#f6ead2;--coral:#a6660b;--coral-soft:#fbeed0;--on-accent:#fff;--sun:#e4a72a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--teal:#f0c070;--teal-soft:#33291a;--coral:#f0b84a;--coral-soft:#33291a;--on-accent:#1f1606;--sun:#f0b84a}}
+:root[data-theme="dark"]{--teal:#f0c070;--teal-soft:#33291a;--coral:#f0b84a;--coral-soft:#33291a;--on-accent:#1f1606;--sun:#f0b84a}
+.brand .mark{color:var(--teal)}
+.brand .mark span{color:var(--sun)}
+.banner img{object-position:center 40%}
+.pil-1{--pc:var(--coral)}.pil-2{--pc:#2f5a61}.pil-3{--pc:#c9594b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pil-2{--pc:#8fc1c0}:root:not([data-theme="light"]) .pil-3{--pc:#ef8a7c}}
+:root[data-theme="dark"] .pil-2{--pc:#8fc1c0}:root[data-theme="dark"] .pil-3{--pc:#ef8a7c}
+.door{border-top:5px solid var(--pc)}
+.door .box-label{color:var(--pc);border-color:var(--pc)}
+.fig b{color:var(--coral);white-space:nowrap}
+/* Composants du Lab */
+.logos{display:flex;gap:18px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:var(--r);padding:16px 20px;border:1px solid var(--line)}
+.logos img{height:64px;width:auto}
+.open{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.slot{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--coral);border-radius:var(--r);padding:14px 16px}
+.slot b{font-family:var(--display);font-size:1.3rem;display:block}
+.slot span{color:var(--muted);font-size:.95rem}
+.slot.opt{border-left-color:var(--line)}
+.month h3{margin:18px 0 8px;color:var(--coral)}
+.cal-ev{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cal-ev .d{font-family:var(--display);font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-size:1.05rem;background:var(--teal-soft)}
+td.p{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.news .body{display:grid;gap:10px;color:var(--muted)}
+.news .body h3{color:var(--ink)}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.pics img,.card img.thumb{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.project{grid-template-columns:1fr 280px;gap:24px}
+.project img{width:100%;border-radius:8px}
+.note{font-size:.85rem;color:var(--muted)}
+.btn{min-height:44px}
+@media (max-width:860px){.open,.project{grid-template-columns:1fr}.cal-ev{grid-template-columns:1fr;gap:4px}.banner{aspect-ratio:2/1}}

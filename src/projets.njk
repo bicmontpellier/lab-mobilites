@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+title: Projets au BIC
+permalink: /projets/
+---
+<section class="view">
+  <div class="page-head"><span class="crumb"><a href="{{ '/' | url }}">Accueil</a> / Projets au BIC</span><h1>Projets liés à la mobilité urbaine au BIC</h1><p>Des entreprises accompagnées par le BIC qui inventent les mobilités de demain.</p></div>
+  {% for p in collections.projets %}
+  <article class="card{% if p.data.image %} project{% endif %}"><div class="prose">
+    {% if p.data.etiquette %}<span class="box-label">{{ p.data.etiquette }}</span>{% endif %}
+    <h2>{% if p.data.lien %}<a href="{{ p.data.lien }}">{{ p.data.title }}</a>{% else %}{{ p.data.title }}{% endif %}</h2>
+    {{ p.content | safe }}</div>
+    {% if p.data.image %}<div style="display:grid;gap:10px"><img src="{{ p.data.image | url }}" alt="{{ p.data.title }}">{% for g in p.data.galerie %}<img src="{{ g | url }}" alt="">{% endfor %}</div>{% endif %}
+  </article>
+  {% endfor %}
+</section>

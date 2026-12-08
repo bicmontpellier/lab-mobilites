@@ -1,0 +1,50 @@
+---
+layout: layouts/base.njk
+title: Accueil
+permalink: /
+---
+<section class="view" data-view="accueil">
+  <div class="banner"><img src="{{ '/assets/banniere.jpg' | url }}" alt="Illustration : mobilités douces au-dessus d'un bâtiment" width="1800" height="600"></div>
+  <div class="hero">
+    <div class="hero-main">
+      <span class="box-label">Halle de l'Innovation</span>
+      <h1>{{ site.accroche }}</h1>
+      <p>{{ site.introduction }}</p>
+      <div class="actions"><a class="btn btn-teal" href="{{ '/atelier/' | url }}">Découvrir l'Atelier vélo</a><a class="btn btn-ghost" href="{{ '/planning/' | url }}">Voir le planning</a></div>
+    </div>
+    {% set c = site.contact %}
+    <aside class="ref" aria-label="Contact de l'Atelier">
+      <span><span class="box-label">Contact de l'Atelier</span></span>
+      <span class="name">{{ c.nom }}</span>
+      <p>{{ c.fonction }}. {{ c.presentation }}</p>
+      <span class="line"><a id="ref-mail" href="mailto:{{ c.email }}" style="color:inherit">{{ c.email }}</a><button class="copy" data-copy="ref-mail">Copier</button></span>
+      <span class="line"><span id="ref-tel">{{ c.telephone }}</span><button class="copy" data-copy="ref-tel">Copier</button></span>
+    </aside>
+  </div>
+
+  <div class="doors">
+    <a class="door pil-1" href="{{ '/atelier/' | url }}"><span class="box-label">Réparer</span><h3>L'Atelier vélo école</h3><ul><li>Vélos, VAE, trottinettes, gyropodes</li><li>Réservé aux résidents HDI, agents Métropole et lycée</li><li>Encadré par les enseignants</li></ul><span class="go">En savoir plus →</span></a>
+    <a class="door pil-2" href="{{ '/planning/' | url }}"><span class="box-label">S'organiser</span><h3>Planning et tarifs</h3><ul><li>Jours d'ouverture de la saison</li><li>Révisions VAE et trottinettes</li><li>Devis et conseil gratuits</li></ul><span class="go">Voir le planning →</span></a>
+    <a class="door pil-3" href="{{ '/projets/' | url }}"><span class="box-label">Innover</span><h3>Projets au BIC</h3><ul>{% for p in collections.projets | head(3) %}<li>{{ p.data.title }}</li>{% endfor %}</ul><span class="go">Voir les projets →</span></a>
+  </div>
+
+  <div>
+    <h2>L'Atelier en bref</h2>
+    <div class="figures" style="margin-top:12px">
+      {% for c in site.chiffres %}<div class="fig"><b>{{ c.valeur }}</b><span>{{ c.texte }}</span></div>{% endfor %}
+    </div>
+  </div>
+
+  <div class="section-head"><div><h2>Dernières actualités</h2></div><a href="{{ '/actualites/' | url }}">Toutes les actualités</a></div>
+  <div class="grid3">
+    {% for a in collections.actus | head(3) %}
+    <article class="card">{% if a.data.image %}<img class="thumb" src="{{ a.data.image | url }}" alt="">{% endif %}<span class="meta">{{ a.data.date | dateFr }}</span><h3>{{ a.data.title }}</h3><p>{{ a.data.resume }}</p><a class="more" href="{{ '/actualites/' | url }}#{{ a.fileSlug }}">Lire →</a></article>
+    {% endfor %}
+  </div>
+
+  {% set p = site.porteurs %}
+  <div class="relay">
+    <div><h2>{{ p.titre }}</h2><p>{{ p.texte }}</p></div>
+    <a class="btn btn-teal" href="{{ p.lien }}">{{ p.bouton }}</a>
+  </div>
+</section>

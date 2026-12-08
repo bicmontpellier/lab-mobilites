@@ -1,0 +1,195 @@
+# Configuration de l'interface d'administration (Sveltia CMS)
+# Connexion : « Sign In Using Access Token » avec une clé fine-grained personnelle (jamais « Sign In with GitHub »).
+backend:
+  name: github
+  repo: bicmontpellier/lab-mobilites
+  branch: main
+  commit_messages:
+    create: "Ajout : {{slug}}"
+    update: "Mise à jour : {{slug}}"
+    delete: "Suppression : {{slug}}"
+    uploadMedia: "Fichier ajouté : {{path}}"
+    deleteMedia: "Fichier supprimé : {{path}}"
+
+site_url: https://bicmontpellier.github.io/lab-mobilites/
+display_url: https://bicmontpellier.github.io/lab-mobilites/
+locale: fr
+
+media_folder: src/fichiers
+public_folder: /fichiers
+
+collections:
+  - name: actus
+    label: Actualités
+    label_singular: Actualité
+    description: "Les 3 plus récentes s'affichent sur l'accueil."
+    folder: src/actus
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    sortable_fields: [date, title]
+    summary: "{{date}} · {{title}}"
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - { name: date, label: Date, widget: datetime, time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD" }
+      - { name: resume, label: Résumé, widget: text, hint: "Deux ou trois phrases, affichées sur l'accueil." }
+      - { name: image, label: "Photo principale", widget: image, required: false }
+      - { name: galerie, label: "Autres photos", widget: list, required: false, field: { name: photo, label: Photo, widget: image } }
+      - { name: fichier, label: "Document à télécharger (PDF…)", widget: file, required: false }
+      - { name: lien, label: "Lien (facultatif)", widget: string, required: false, hint: "https://… ou /planning/" }
+      - { name: body, label: "Texte détaillé (facultatif)", widget: markdown, required: false }
+
+  - name: projets
+    label: Projets au BIC
+    label_singular: Projet
+    folder: src/projets
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { name: title, label: "Nom du projet", widget: string }
+      - { name: etiquette, label: "Étiquette (ex. Batteries)", widget: string, required: false }
+      - { name: lien, label: "Site web", widget: string, required: false }
+      - { name: image, label: Photo, widget: image, required: false }
+      - { name: galerie, label: "Autres photos", widget: list, required: false, field: { name: photo, label: Photo, widget: image } }
+      - { name: ordre, label: "Ordre d'affichage", widget: number, required: false, value_type: int, hint: "Plus petit = plus haut. Les 3 premiers apparaissent sur l'accueil." }
+      - { name: body, label: Présentation, widget: markdown }
+
+  - name: planning
+    label: Planning
+    files:
+      - name: planning
+        label: "Jours d'ouverture et permanences"
+        file: src/_data/planning.json
+        description: "Les permanences passées basculent seules dans les archives de la page Planning."
+        fields:
+          - { name: saison, label: "Titre de la saison", widget: string }
+          - name: ouverture
+            label: "Jours d'ouverture habituels"
+            widget: list
+            summary: "{{fields.jour}}"
+            fields:
+              - { name: jour, label: Jour, widget: string }
+              - { name: detail, label: Précision, widget: string }
+              - { name: option, label: "À confirmer (affiché en gris)", widget: boolean, default: false }
+          - name: permanences
+            label: "Permanences datées"
+            widget: list
+            summary: "{{fields.date}} · {{fields.creneau}}"
+            fields:
+              - { name: date, label: Date, widget: datetime, time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD" }
+              - { name: creneau, label: "Créneau (ex. Matin, Après-midi, Journée portes ouvertes)", widget: string }
+              - { name: horaires, label: "Horaires (ex. 9 h – 12 h)", widget: string, required: false }
+
+  - name: pages
+    label: Pages
+    label_singular: Page
+    description: "L'Atelier vélo et les Tarifs : une introduction, des étapes, des sections de cartes."
+    folder: src/pages
+    create: false
+    delete: false
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - { name: menu, label: "Nom dans le fil d'Ariane", widget: string }
+      - { name: permalink, label: Adresse, widget: hidden }
+      - { name: introduction, label: Introduction, widget: markdown }
+      - name: encart
+        label: "Encadré d'avertissement (facultatif)"
+        widget: object
+        required: false
+        fields:
+          - { name: titre, label: Titre, widget: string, required: false }
+          - { name: texte, label: Texte, widget: markdown, required: false }
+      - { name: etapes_titre, label: "Titre des étapes", widget: string, required: false }
+      - { name: etapes, label: "Étapes numérotées", widget: list, required: false, field: { name: etape, label: Étape, widget: string } }
+      - name: sections
+        label: Sections
+        label_singular: Section
+        widget: list
+        required: false
+        summary: "{{fields.titre}}"
+        fields:
+          - { name: titre, label: "Titre de la section", widget: string, required: false }
+          - { name: colonnes, label: "Cartes par ligne", widget: select, options: [1, 2, 3], default: 2 }
+          - name: blocs
+            label: Cartes
+            label_singular: Carte
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: etiquette, label: "Étiquette (facultatif)", widget: string, required: false }
+              - { name: titre, label: Titre, widget: string }
+              - { name: texte, label: Texte, widget: markdown }
+              - { name: lien, label: "Lien (facultatif)", widget: string, required: false, hint: "https://… ou /tarifs/" }
+              - { name: texte_lien, label: "Texte du lien", widget: string, required: false }
+      - name: tableau
+        label: "Tableau de prix (facultatif)"
+        widget: object
+        required: false
+        fields:
+          - { name: titre, label: Titre, widget: string, required: false }
+          - { name: note, label: "Note sous le tableau", widget: string, required: false }
+          - name: lignes
+            label: Lignes
+            widget: list
+            required: false
+            summary: "{{fields.intervention}} · {{fields.prix}}"
+            fields:
+              - { name: intervention, label: Intervention, widget: string }
+              - { name: prix, label: Prix, widget: string }
+      - { name: fichier, label: "PDF à télécharger (facultatif)", widget: file, required: false }
+      - { name: fichier_titre, label: "Titre du PDF", widget: string, required: false }
+      - name: logos
+        label: "Logos des partenaires (facultatif)"
+        widget: list
+        required: false
+        summary: "{{fields.nom}}"
+        fields:
+          - { name: nom, label: Nom, widget: string }
+          - { name: image, label: Logo, widget: image }
+
+  - name: reglages
+    label: Réglages
+    files:
+      - name: site
+        label: "Accueil, contact et chiffres"
+        file: src/_data/site.json
+        fields:
+          - { name: titre, label: "Nom du site", widget: string }
+          - { name: sous_titre, label: "Sous-titre", widget: string }
+          - { name: accroche, label: "Titre de l'accueil", widget: string }
+          - { name: introduction, label: "Texte d'accueil", widget: text }
+          - name: contact
+            label: "Contact de l'Atelier"
+            widget: object
+            fields:
+              - { name: nom, label: Nom, widget: string }
+              - { name: fonction, label: Fonction, widget: string }
+              - { name: email, label: "Adresse e-mail", widget: string }
+              - { name: telephone, label: Téléphone, widget: string }
+              - { name: presentation, label: Présentation, widget: text }
+          - name: chiffres
+            label: "Chiffres clés de l'accueil"
+            widget: list
+            summary: "{{fields.valeur}} {{fields.texte}}"
+            fields:
+              - { name: valeur, label: Valeur, widget: string }
+              - { name: texte, label: Légende, widget: string }
+          - name: porteurs
+            label: "Encadré « porteurs de projet »"
+            widget: object
+            fields:
+              - { name: titre, label: Titre, widget: string }
+              - { name: texte, label: Texte, widget: text }
+              - { name: bouton, label: "Texte du bouton", widget: string }
+              - { name: lien, label: "Lien du bouton", widget: string }
+      - name: navigation
+        label: Menu
+        file: src/_data/navigation.json
+        fields:
+          - name: items
+            label: "Entrées du menu"
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: titre, label: Libellé, widget: string }
+              - { name: url, label: "Adresse (ex. /planning/)", widget: string }

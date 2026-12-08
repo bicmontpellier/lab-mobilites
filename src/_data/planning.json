@@ -1,0 +1,627 @@
+{
+  "saison": "Saison 2025-2026",
+  "ouverture": [
+    {
+      "jour": "Mercredi",
+      "detail": "Toute la journée",
+      "option": false
+    },
+    {
+      "jour": "Jeudi matin",
+      "detail": "Ouverture assurée",
+      "option": false
+    },
+    {
+      "jour": "Jeudi après-midi, certains lundis",
+      "detail": "En option, à confirmer sur place",
+      "option": true
+    }
+  ],
+  "permanences": [
+    {
+      "date": "2024-04-23",
+      "creneau": "Inauguration de l’Atelier du lab mobilité urbaine",
+      "horaires": "18 h 30"
+    },
+    {
+      "date": "2024-04-24",
+      "creneau": "M.COQUARD classe EMTEC (scolaire)",
+      "horaires": "9 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-05-02",
+      "creneau": "M.SALINAS classe EMTEC",
+      "horaires": "13 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-05-13",
+      "creneau": "M.COQUARD classe ETVMS (apprentis)",
+      "horaires": "8 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-05-15",
+      "creneau": "M.COQUARD classe EMTEC",
+      "horaires": "8 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-05-16",
+      "creneau": "M.SALINAS classe ETVMS / EMTEC",
+      "horaires": "jusqu'à 17 h 30"
+    },
+    {
+      "date": "2024-05-23",
+      "creneau": "M.SALINAS classe ETVMS",
+      "horaires": "8 h 30 – 12 h 30"
+    },
+    {
+      "date": "2024-06-17",
+      "creneau": "M.COQUARD classe ETVMS",
+      "horaires": "8 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-06-20",
+      "creneau": "M.SALINAS classe ETVMS",
+      "horaires": "8 h 30 – 12 h 30"
+    },
+    {
+      "date": "2024-06-24",
+      "creneau": "M.COQUARD classe ETVMS",
+      "horaires": "8 h 30 – 17 h 30"
+    },
+    {
+      "date": "2024-06-27",
+      "creneau": "M.SALINAS classe ETVMS",
+      "horaires": "8 h 30 – 12 h 30"
+    },
+    {
+      "date": "2024-07-05",
+      "creneau": "RDV à la rentrée !!!",
+      "horaires": ""
+    },
+    {
+      "date": "2024-09-18",
+      "creneau": "Journée porte ouverte",
+      "horaires": "9 h – 17 h"
+    },
+    {
+      "date": "2024-09-24",
+      "creneau": "Matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2024-09-25",
+      "creneau": "Matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2024-09-25",
+      "creneau": "Après-midi",
+      "horaires": ""
+    },
+    {
+      "date": "2024-09-30",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-09-30",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-10-01",
+      "creneau": "Matinée",
+      "horaires": "9 h – 12 h"
+    },
+    {
+      "date": "2024-10-02",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-10-02",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-10-07",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-10-07",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-10-08",
+      "creneau": "Matinée",
+      "horaires": "9 h – 12 h"
+    },
+    {
+      "date": "2024-10-09",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-10-09",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-10-15",
+      "creneau": "Matinée",
+      "horaires": "9 h – 12 h"
+    },
+    {
+      "date": "2024-10-16",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-10-16",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-04",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-11-04",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-05",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-11-06",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-11-06",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-12",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-11-13",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-11-13",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-19",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-11-20",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-11-20",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-25",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-11-25",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-26",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-11-27",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-11-27",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-12-03",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-12-04",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-12-04",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-12-09",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-12-09",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-12-10",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-12-11",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2024-12-11",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-12-17",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2024-12-18",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2024-12-18",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-01-07",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-01-08",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-01-08",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-01-13",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-01-13",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-01-20",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-01-20",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-01-27",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-01-27",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-02-14",
+      "creneau": "Ouvert toute la journée !",
+      "horaires": ""
+    },
+    {
+      "date": "2025-03-04",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-03-05",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-03-05",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-03-11",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-03-12",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-03-12",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-03-19",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-03-19",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-03-26",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-03-26",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-03-27",
+      "creneau": "Event privé : Présentation du ouicycle",
+      "horaires": ""
+    },
+    {
+      "date": "2025-04-02",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-04-02",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-04-08",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-04-09",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-04-09",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-04-28",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-04-28",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-05-06",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-05-07",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-05-07",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-05-13",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-05-14",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-05-14",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-05-19",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-05-19",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-05-20",
+      "creneau": "Matin",
+      "horaires": "9 h"
+    },
+    {
+      "date": "2025-05-21",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-05-21",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-06-02",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-06-02",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-06-16",
+      "creneau": "Matin",
+      "horaires": "8 h 30"
+    },
+    {
+      "date": "2025-06-16",
+      "creneau": "Après-midi",
+      "horaires": "14 h"
+    },
+    {
+      "date": "2025-09-24",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-09-25",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-01",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-02",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-08",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-09",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-15",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-10-16",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-05",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-06",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-12",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-13",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-19",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-20",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-26",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-11-27",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-03",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-04",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-10",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-11",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-17",
+      "creneau": "Ouvert la journée",
+      "horaires": ""
+    },
+    {
+      "date": "2025-12-18",
+      "creneau": "Ouvert la matinée",
+      "horaires": ""
+    }
+  ]
+}
